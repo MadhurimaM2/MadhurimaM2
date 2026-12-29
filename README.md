@@ -185,17 +185,15 @@ Indian Institute of Technology, Kanpur, India
 
 ### 📈 Financial Portfolio Risk Analysis and Optimization (AI Assisted)
 
-**Ongoing**
-
 </div>
 
-- Developing an interactive web application that accepts user-uploaded stock portfolios, calculates performance metrics and portfolio risk and **classifies portfolios** into low, medium, and high-risk categories, identifies the **highest risk-contributing stock** using **portfolio risk contribution analysis**.
+- Developed an interactive web application that accepts user-uploaded stock portfolios, calculates performance metrics and portfolio risk and **classifies portfolios** into low, medium, and high-risk categories, identifies the **highest risk-contributing stock** using **portfolio risk contribution analysis**.
 
-- Implementing a **simulation** of 5000 portfolios across a 15-stock universe spanning technology, communication services, healthcare, energy, consumer, and financial sectors; establishing Q1 and Q3 portfolio volatility thresholds to classify risk levels.
+- Implemented a **simulation** of 5000 portfolios across a 15-stock universe spanning technology, communication services, healthcare, energy, consumer, and financial sectors; establishing Q1 and Q3 portfolio volatility thresholds to classify risk levels.
 
-- Integrating minimum-variance and maximum-Sharpe-ratio **optimization** to generate alternative asset allocations, with visual comparisons of the user's original portfolio and both optimized portfolios.
+- Integrated minimum-variance and maximum-Sharpe-ratio **optimization** to generate alternative asset allocations, with visual comparisons of the user's original portfolio and both optimized portfolios.
 
-- Integrating a large language model (**LLM**) to translate Python-generated financial metrics, risk classifications, and optimization results into clear, plain-language explanations for users.
+- Integrated a large language model (**LLM**) to translate Python-generated financial metrics, risk classifications, and optimization results into clear, plain-language explanations for users.
 
 <div align="center">
 

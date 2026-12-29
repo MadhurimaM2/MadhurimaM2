@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FADADD,100:E6D6FF&height=200&section=header&text=Hi,%20I'm%20Madhurima!&fontSize=38&fontColor=6D4C5B&fontAlignY=35&desc=Applied%20Data%20Science%20%7C%20Statistics%20%7C%20Analytics&descAlignY=55&descSize=16"
@@ -112,29 +112,32 @@ Indian Institute of Technology, Kanpur, India
 
 <div align="center">
 
-### 🦺 AI-Based PPE Compliance Monitoring
+### 🛡️ Fake Profile Detection by Clustering
 
-**Computer Vision | Deep Learning**
+**Semi-Supervised Learning**
+
+<img src="https://img.shields.io/badge/96%25%20ROC--AUC-E9B7D2?style=flat" alt="96% ROC-AUC"/>
 
 </div>
 
-- Developed an AI-based PPE compliance monitoring application to identify potential workplace safety violations using computer vision.
-- Implemented **Image Inspection and Video Monitoring** workflows to detect PPE compliance issues in visual data.
-- Integrated user-defined polygon monitoring zones and configurable detection confidence, violation persistence, and grace periods for zone-aware monitoring.
-- Implemented **Standard and High-Priority alerts**, annotated image and video outputs, and downloadable CSV violation logs to support safety monitoring and incident review.
+- Developed a semi-supervised learning approach to identify potentially fake social media profiles using unlabelled behavioral data.
+- Performed exploratory data analysis and **feature engineering** to prepare profile characteristics for clustering and classification.
+- Used **K-Means Clustering**, subject-matter-expert (SME) labelling, and pseudo-label generation to construct training labels for supervised models.
+- Evaluated **Logistic Regression, Random Forest, XGBoost** models using hyperparameter tuning and cross-validation on pseudo-labelled data.
+- Logistic Regression performed best on the entire dataset with **96% ROC-AUC, 90% precision and 93% recall.**
+- The pseudo labels tested against the true labels gave an accuracy of around 90%, thus validating the semi-supervised learning approach.
 
 <div align="center">
 
-<a href="https://github.com/MadhurimaM2/AI-based-PPE-Compliance-Monitoring-Application-and-Alert-System">
-  <img src="https://img.shields.io/badge/View%20Project-E9B7D2?style=for-the-badge&logo=github&logoColor=17365D" alt="View PPE Compliance Monitoring project"/>
+<a href="https://github.com/MadhurimaM2/Fake-Profile-Detection-by-Clustering">
+  <img src="https://img.shields.io/badge/View%20Project-E9B7D2?style=for-the-badge&logo=github&logoColor=17365D" alt="View fake profile detection project"/>
 </a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/YOLO-9BBDEB?style=flat" alt="YOLO"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-E9B7D2?style=flat" alt="Computer Vision"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-C7B8F0?style=flat" alt="Deep Learning"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
 
 </div>
 
@@ -194,9 +197,7 @@ Indian Institute of Technology, Kanpur, India
 
 <div align="center">
 
-<a href="https://github.com/MadhurimaM2/AI-Assisted-Interactive-Dashboard-for-Portfolio-Risk-Analysis-and-Optimization">
-  <img src="https://img.shields.io/badge/View%20Project-9BBDEB?style=for-the-badge&logo=github&logoColor=17365D" alt="View Financial Portfolio Risk Analysis project"/>
-</a>
+<img src="https://img.shields.io/badge/ONGOING-C7B8F0?style=flat" alt="Ongoing project"/>
 
 <br/><br/>
 
@@ -235,4 +236,3 @@ I'm always interested in connecting with people working in data science, statist
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,26&height=110&section=footer" width="100%" alt="Pastel gradient footer"/>
 </div>
-```

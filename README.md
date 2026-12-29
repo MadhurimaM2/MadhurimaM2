@@ -182,6 +182,12 @@ Indian Institute of Technology, Kanpur, India
 
 ### 📈 Financial Portfolio Risk Analysis and Optimization (AI Assisted)
 
+**Financial Portfolio Analysis**
+
+<a href="https://github.com/MadhurimaM2/AI-Assisted-Interactive-Dashboard-for-Portfolio-Risk-Analysis-and-Optimization">
+  <img src="https://img.shields.io/badge/View%20Project-9BBDEB?style=for-the-badge&logo=github&logoColor=17365D" alt="View Financial Portfolio Risk Analysis project"/>
+</a>
+
 </div>
 
 - Developed an interactive web application that accepts user-uploaded stock portfolios, calculates performance metrics and portfolio risk and **classifies portfolios** into low, medium, and high-risk categories, identifies the **highest risk-contributing stock** using **portfolio risk contribution analysis**.
@@ -194,9 +200,7 @@ Indian Institute of Technology, Kanpur, India
 
 <div align="center">
 
-<a href="https://github.com/MadhurimaM2/AI-Assisted-Interactive-Dashboard-for-Portfolio-Risk-Analysis-and-Optimization">
-  <img src="https://img.shields.io/badge/View%20Project-9BBDEB?style=for-the-badge&logo=github&logoColor=17365D" alt="View Financial Portfolio Risk Analysis project"/>
-</a>
+<img src="https://img.shields.io/badge/FINANCIAL%20ANALYTICS%20%7C%20PORTFOLIO%20OPTIMIZATION-9BBDEB?style=flat" alt="Financial analytics and portfolio optimization"/>
 
 <br/><br/>
 

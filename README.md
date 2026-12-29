@@ -1,9 +1,8 @@
-
 ```html
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FADADD,100:E6D6FF&height=200&section=header&text=Hi,%20I'm%20Madhurima!&fontSize=38&fontColor=6D4C5B&fontAlignY=35&desc=Applied%20Data%20Science%20%7C%20Statistics%20%7C%20Analytics&descAlignY=55&descSize=16"
-  width="100%" alt="Pastel gradient header"/>
+width="100%" alt="Pastel gradient header"/>
 </div>
 
 ## 👋 About Me
@@ -115,13 +114,13 @@ Indian Institute of Technology, Kanpur, India
 
 ### 🦺 AI-Based PPE Compliance Monitoring
 
-**Computer Vision | Deep Learning | Safety Analytics**
+**Computer Vision | Deep Learning**
 
 </div>
 
-- Developed an AI-based application for **PPE compliance monitoring**, identifying potential safety violations through YOLO-based object detection.
-- Implemented **Image Inspection and Video Monitoring** workflows to analyze uploaded visual data and detect PPE violations.
-- Integrated user-defined polygon monitoring zones, configurable detection confidence, violation persistence, and grace periods for zone-aware monitoring.
+- Developed an AI-based PPE compliance monitoring application to identify potential workplace safety violations using computer vision.
+- Implemented **Image Inspection and Video Monitoring** workflows to detect PPE compliance issues in visual data.
+- Integrated user-defined polygon monitoring zones and configurable detection confidence, violation persistence, and grace periods for zone-aware monitoring.
 - Implemented **Standard and High-Priority alerts**, annotated image and video outputs, and downloadable CSV violation logs to support safety monitoring and incident review.
 
 <div align="center">
